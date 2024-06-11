@@ -1,5 +1,4 @@
-
-               GUIDE
+GUIDE
 
 ================== TABLE OF CONTENTS ==================
 1. Introduction
